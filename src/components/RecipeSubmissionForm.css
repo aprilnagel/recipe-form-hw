@@ -1,0 +1,46 @@
+.recipe-form-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+.recipe-form label {
+  display: block;
+  margin-top: 10px;
+}
+
+.recipe-form input,
+.recipe-form textarea,
+.recipe-form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+.ingredient-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+}
+
+.submit-btn {
+  margin-top: 20px;
+  padding: 10px;
+}
+
+.recipe-card {
+  margin-top: 30px;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+.recipe-card img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+}
